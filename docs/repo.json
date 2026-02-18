@@ -1,0 +1,18 @@
+{
+    "name": "My Custom WebOS Repo",
+    "id": "com.myname.repo",
+    "icon": "apps/com.example.snake/icon.png",
+    "apps": [
+        {
+            "id": "com.example.snake",
+            "version": "1.0.0",
+            "type": "web",
+            "title": "Remote Snake",
+            "appDescription": "A classic Snake game controlled by TV remote.",
+            "icon": "apps/com.example.snake/icon.png",
+            "downloadUrl": "apps/com.example.snake/com.example.snake_1.0.0_all.ipk",
+            "sourceUrl": "https://github.com/dikag0d/webos-snakegame",
+            "min_webos_version": "1.0.0"
+        }
+    ]
+}

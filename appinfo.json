@@ -1,0 +1,12 @@
+{
+    "id": "com.example.snake",
+    "version": "1.0.0",
+    "vendor": "My Company",
+    "type": "web",
+    "main": "index.html",
+    "title": "Remote Snake",
+    "icon": "icon.png",
+    "requiredPermissions": [
+        "public.audio" 
+    ]
+}
