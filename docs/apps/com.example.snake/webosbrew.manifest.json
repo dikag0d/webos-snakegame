@@ -1,0 +1,15 @@
+{
+    "id": "com.example.snake",
+    "version": "1.0.0",
+    "type": "web",
+    "title": "Remote Snake",
+    "appDescription": "A classic Snake game controlled by TV remote.",
+    "iconUri": "https://dikag0d.github.io/webos-snakegame/apps/com.example.snake/icon.png",
+    "sourceUrl": "https://github.com/dikag0d/webos-snakegame",
+    "rootRequired": false,
+    "ipkUrl": "https://dikag0d.github.io/webos-snakegame/apps/com.example.snake/com.example.snake_1.0.0_all.ipk",
+    "ipkHash": {
+        "sha256": "9471d340c35637eb0815a469e7ba1f3b3391e0df421dfe8e0d9ac6e755282592"
+    },
+    "ipkSize": 357408
+}
